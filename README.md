@@ -1,0 +1,44 @@
+# Hi, I'm Mhammad Ali Dirany 👋
+
+**Junior AI Engineer** · Computer & Communications Engineer (AUST) · Lebanon 🇱🇧 — open to roles in **Lebanon, the GCC and Europe** (on-site, remote or relocation)
+
+I build applied AI systems that leave the notebook and run on real hardware and real networks:
+**LLM agents & MCP**, **RAG**, **edge computer vision**, and **industrial / OT systems**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mhammad%20Dirany-0A66C2?logo=linkedin)](https://linkedin.com/in/mhammad-dirany-82a53b2b8)
+[![Portfolio](https://img.shields.io/badge/Portfolio-live-222?logo=githubpages)](https://mhammaddiranyeng-cell.github.io/ai-automation-portfolio/)
+
+---
+
+### 🔧 What I work with
+
+| Area | Stack |
+|---|---|
+| AI / ML | Python · PyTorch · YOLOv8 · TensorFlow Lite · MediaPipe · LSTM · faster-whisper |
+| LLMs & Agents | Claude API · Gemini · multi-agent systems · RAG · Model Context Protocol (MCP) · structured outputs |
+| Edge & Industrial | Raspberry Pi 4 · ESP32 · MQTT · Modbus RTU/TCP · PLC ladder logic (Delta DVP) |
+| Software | FastAPI · Flask · Java Spring Boot · React · JavaScript |
+| Networking & Security | CCNA (R&S) · ISP networking · ICS/OT security · Google Cybersecurity Certificate |
+
+### 🚀 Featured projects
+
+| Project | What it does |
+|---|---|
+| [**RiverExtract**](https://github.com/mhammaddiranyeng-cell/RiverExtract) | YOLOv8n on a Raspberry Pi 4 sorts river waste on a PLC-controlled conveyor. Exhibited at the AUST Innovation Expo 2026; **being deployed in Chtoura** at the municipality's request. |
+| [**modbus-mcp-guard**](https://github.com/mhammaddiranyeng-cell/modbus-mcp-guard) | Read-only MCP server that lets an LLM agent inspect Modbus/PLC devices safely — allow-listed registers, rate limits, audit log, zero write paths. |
+| [**gemini-mcp-ops-agent**](https://github.com/mhammaddiranyeng-cell/gemini-mcp-ops-agent) | MCP server + autonomous ops agent with dynamic tool discovery, SLA policy resources and a human-approval gate. |
+| [**gemini-graph-vector-rag**](https://github.com/mhammaddiranyeng-cell/gemini-graph-vector-rag) | Hybrid graph + vector retrieval-augmented generation. |
+| [**ai-email-triage**](https://github.com/mhammaddiranyeng-cell/ai-email-triage) | Webhook that classifies email, scores priority and drafts replies with Claude structured outputs. |
+| [**ai-invoice-extractor**](https://github.com/mhammaddiranyeng-cell/ai-invoice-extractor) | PDF invoices → validated JSON + CSV ledger, with arithmetic checks. |
+| [**kepler-exoplanet-classifier**](https://github.com/mhammaddiranyeng-cell/kepler-exoplanet-classifier) | End-to-end ML app (Flask API + Streamlit) classifying Kepler exoplanet candidates. |
+
+Also built: **ICS-Sentinel** (agentic, audit-only ICS/OT security auditor using RAG + MCP), **Crowd Control Crew** (fully local two-agent IT ops system, AI Agent Hackathon, Nov 2026), and research on **tiny neural predictors for DPCM** on speech & ECG signals with Dr. Gaby Abou Haidar.
+
+### 🏆 Highlights
+- 🥇 1st Place — AUST Programming Competition, all campuses (2024)
+- Huawei ICT Competition, Cloud Track (2026) · LebNet × LebSci Quantum Computing Cohort (2026)
+- Anthropic Academy: Claude 101, Claude Code 101, Claude Platform 101
+- Co-founder & VP of NABA NGO — grant writing and programs with Oxfam, CARE International and FE-MALE
+- Internships: **OGERO** (React + Spring Boot) · **IDH** (ISP networking)
+
+🗣️ Arabic (native) · English (C2)
