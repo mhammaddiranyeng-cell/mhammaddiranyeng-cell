@@ -25,7 +25,7 @@ I build applied AI systems that leave the notebook and run on real hardware and 
 | Project | What it does |
 |---|---|
 | [**RiverExtract**](https://github.com/mhammaddiranyeng-cell/RiverExtract) | YOLOv8n on a Raspberry Pi 4 sorts river waste on a PLC-controlled conveyor. Exhibited at the AUST Innovation Expo 2026; **being deployed in Chtoura** at the municipality's request. |
-| [**pqc-readiness-scanner**](https://github.com/mhammaddiranyeng-cell/pqc-readiness-scanner) | Post-quantum readiness agent: detects **ML-KEM** hybrid key exchange on TLS/SSH, inventories certificate & host-key algorithms, outputs a crypto inventory and an AI migration plan. |
+| [**kemprobe**](https://github.com/mhammaddiranyeng-cell/kemprobe) | Post-quantum readiness agent: detects **ML-KEM** hybrid key exchange on TLS/SSH, inventories certificate & host-key algorithms, outputs a crypto inventory and an AI migration plan. |
 | [**modbus-mcp-guard**](https://github.com/mhammaddiranyeng-cell/modbus-mcp-guard) | Read-only MCP server that lets an LLM agent inspect Modbus/PLC devices safely — allow-listed registers, rate limits, audit log, zero write paths. |
 | [**bilingual-rag-assistant**](https://github.com/mhammaddiranyeng-cell/bilingual-rag-assistant) | Ask documents questions in **Arabic or English**; Arabic-aware retrieval and grounded, cited answers in the language you asked. |
 | [**edge-yolo-benchmark**](https://github.com/mhammaddiranyeng-cell/edge-yolo-benchmark) | Benchmarks detection pipelines on CPU / Raspberry Pi — latency, p95, FPS, memory and mAP per input size × precision, with an accuracy-vs-speed Pareto report. Runs offline. |
